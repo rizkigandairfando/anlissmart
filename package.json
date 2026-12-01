@@ -1,0 +1,7 @@
+{
+  "name": "finsight-business-analytics",
+  "version": "2.1.0",
+  "private": true,
+  "description": "FINSIGHT static Vercel app using Supabase Auth and database directly",
+  "scripts": {"start": "npx serve public"}
+}
